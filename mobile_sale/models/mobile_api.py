@@ -34,6 +34,13 @@ class MobileApi(models.AbstractModel):
         return super()._mobile_home_tiles() + [
             {'key': 'sale_to_approve', 'label': _('Confirm quotations'), 'feature': 'sale', 'capability': 'approve', 'sequence': 60},
             {'key': 'sale_mine', 'label': _('My quotations'), 'feature': 'sale', 'capability': 'view', 'sequence': 61},
+            {'key': 'day_plan', 'label': _("Today's plan"), 'feature': 'sale', 'capability': 'view', 'sequence': 59},
+        ]
+
+    @api.model
+    def _mobile_home_shortcuts(self):
+        return super()._mobile_home_shortcuts() + [
+            {'key': 'day_plan', 'label': _("Today's plan"), 'feature': 'sale', 'capability': 'view'},
         ]
 
     @api.model

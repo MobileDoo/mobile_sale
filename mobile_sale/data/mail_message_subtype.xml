@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Visits at the customer's, checked in from the phone: an internal note of its own kind, to find the last one. -->
+    <record id="mt_visit" model="mail.message.subtype">
+        <field name="name">Customer visit</field>
+        <field name="internal" eval="True"/>
+        <field name="default" eval="False"/>
+        <field name="hidden" eval="True"/>
+        <field name="sequence">99</field>
+    </record>
+    <!-- "Visit today" from the phone (API 1.27): the stops of the day plan; done when checked in at the customer's. -->
+    <record id="mail_activity_type_visit" model="mail.activity.type">
+        <field name="name">Customer visit</field>
+        <field name="icon">fa-map-marker</field>
+        <field name="sequence">40</field>
+    </record>
+</odoo>

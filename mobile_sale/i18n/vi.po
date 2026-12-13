@@ -66,3 +66,66 @@ msgstr "Doanh số tháng này"
 #, python-format
 msgid "Sales today"
 msgstr "Doanh số hôm nay"
+
+#. module: mobile_sale
+#. odoo-python
+#: code:addons/mobile_sale/models/mobile_sale_customer.py:0
+msgid "Visit at the customer"
+msgstr "Thăm khách hàng"
+
+#. module: mobile_sale
+#: model:mail.activity.type,name:mobile_sale.mail_activity_type_visit
+#: model:mail.message.subtype,name:mobile_sale.mt_visit
+msgid "Customer visit"
+msgstr "Thăm khách hàng"
+
+#. module: mobile_sale
+#. odoo-python
+#: code:addons/mobile_sale/models/mobile_api.py:0
+msgid "Today's plan"
+msgstr "Kế hoạch hôm nay"
+
+#. module: mobile_sale
+#. odoo-python
+#: code:addons/mobile_sale/models/mobile_sale_customer.py:0
+msgid "Visit"
+msgstr "Ghé thăm"
+
+#. module: mobile_sale
+#. odoo-python
+#: code:addons/mobile_sale/models/mobile_sale_customer.py:0
+msgid "An order line is not valid."
+msgstr "Có dòng đơn hàng không hợp lệ."
+
+#. module: mobile_sale
+#. odoo-python
+#: code:addons/mobile_sale/models/mobile_sale_customer.py:0
+msgid "A product of this order cannot be sold any more."
+msgstr "Có sản phẩm trong đơn không còn được bán."
+
+#. module: mobile_sale
+#. odoo-python
+#: code:addons/mobile_sale/models/mobile_sale_customer.py:0
+msgid "Add at least one product."
+msgstr "Hãy thêm ít nhất một sản phẩm."
+
+#. module: mobile_sale
+#. odoo-python
+#: code:addons/mobile_sale/models/mobile_sale_customer.py:0
+msgid "Unknown catalog."
+msgstr "Danh mục không hợp lệ."
+
+#. module: mobile_sale
+#: model:ir.model.fields,field_description:mobile_sale.field_res_config_settings__mobile_sale_routing_url
+msgid "Routing service for the day plan"
+msgstr "Dịch vụ tính đường cho kế hoạch trong ngày"
+
+#. module: mobile_sale
+#: model:ir.model.fields,help:mobile_sale.field_res_config_settings__mobile_sale_routing_url
+msgid "An OSRM-compatible routing service (your own, or https://router.project-osrm.org for a test): the day plan of salespeople is ordered by driving time on real roads. Customer locations are sent to it. Empty: by straight-line distance, nothing leaves Odoo."
+msgstr "Dịch vụ tính đường tương thích OSRM (máy chủ riêng, hoặc https://router.project-osrm.org để thử): kế hoạch trong ngày của nhân viên kinh doanh được sắp theo thời gian lái xe trên đường thật. Vị trí khách hàng được gửi tới dịch vụ này. Để trống: sắp theo khoảng cách đường chim bay, không gửi gì ra ngoài Odoo."
+
+#. module: mobile_sale
+#: model_terms:ir.ui.view,arch_db:mobile_sale.res_config_settings_view_form
+msgid "Salespeople's day plan ordered by driving time on real roads, from an OSRM-compatible service (your own server, or https://router.project-osrm.org for a test). Customer locations are sent to it. Empty: by straight-line distance, nothing leaves Odoo."
+msgstr "Kế hoạch trong ngày của nhân viên kinh doanh sắp theo thời gian lái xe trên đường thật, từ một dịch vụ tương thích OSRM (máy chủ riêng, hoặc https://router.project-osrm.org để thử). Vị trí khách hàng được gửi tới dịch vụ này. Để trống: sắp theo khoảng cách đường chim bay, không gửi gì ra ngoài Odoo."
