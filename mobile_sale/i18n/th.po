@@ -51,3 +51,66 @@ msgstr "ยอดขายเดือนนี้"
 #, python-format
 msgid "Sales today"
 msgstr "ยอดขายวันนี้"
+
+#. module: mobile_sale
+#. odoo-python
+#: code:addons/mobile_sale/models/mobile_sale_customer.py:0
+msgid "Visit at the customer"
+msgstr "เยี่ยมลูกค้า"
+
+#. module: mobile_sale
+#: model:mail.activity.type,name:mobile_sale.mail_activity_type_visit
+#: model:mail.message.subtype,name:mobile_sale.mt_visit
+msgid "Customer visit"
+msgstr "การเยี่ยมลูกค้า"
+
+#. module: mobile_sale
+#. odoo-python
+#: code:addons/mobile_sale/models/mobile_api.py:0
+msgid "Today's plan"
+msgstr "แผนวันนี้"
+
+#. module: mobile_sale
+#. odoo-python
+#: code:addons/mobile_sale/models/mobile_sale_customer.py:0
+msgid "Visit"
+msgstr "เข้าพบ"
+
+#. module: mobile_sale
+#. odoo-python
+#: code:addons/mobile_sale/models/mobile_sale_customer.py:0
+msgid "An order line is not valid."
+msgstr "มีรายการสั่งซื้อที่ไม่ถูกต้อง"
+
+#. module: mobile_sale
+#. odoo-python
+#: code:addons/mobile_sale/models/mobile_sale_customer.py:0
+msgid "A product of this order cannot be sold any more."
+msgstr "มีสินค้าในคำสั่งซื้อนี้ที่ไม่สามารถขายได้แล้ว"
+
+#. module: mobile_sale
+#. odoo-python
+#: code:addons/mobile_sale/models/mobile_sale_customer.py:0
+msgid "Add at least one product."
+msgstr "เพิ่มสินค้าอย่างน้อยหนึ่งรายการ"
+
+#. module: mobile_sale
+#. odoo-python
+#: code:addons/mobile_sale/models/mobile_sale_customer.py:0
+msgid "Unknown catalog."
+msgstr "ไม่รู้จักแค็ตตาล็อกนี้"
+
+#. module: mobile_sale
+#: model:ir.model.fields,field_description:mobile_sale.field_res_config_settings__mobile_sale_routing_url
+msgid "Routing service for the day plan"
+msgstr "บริการคำนวณเส้นทางสำหรับแผนประจำวัน"
+
+#. module: mobile_sale
+#: model:ir.model.fields,help:mobile_sale.field_res_config_settings__mobile_sale_routing_url
+msgid "An OSRM-compatible routing service (your own, or https://router.project-osrm.org for a test): the day plan of salespeople is ordered by driving time on real roads. Customer locations are sent to it. Empty: by straight-line distance, nothing leaves Odoo."
+msgstr "บริการคำนวณเส้นทางที่รองรับ OSRM (เซิร์ฟเวอร์ของคุณเอง หรือ https://router.project-osrm.org สำหรับทดสอบ): แผนประจำวันของพนักงานขายจะเรียงตามเวลาขับรถบนถนนจริง ตำแหน่งลูกค้าจะถูกส่งไปยังบริการนี้ เว้นว่าง: เรียงตามระยะทางเส้นตรง ไม่มีข้อมูลออกนอก Odoo"
+
+#. module: mobile_sale
+#: model_terms:ir.ui.view,arch_db:mobile_sale.res_config_settings_view_form
+msgid "Salespeople's day plan ordered by driving time on real roads, from an OSRM-compatible service (your own server, or https://router.project-osrm.org for a test). Customer locations are sent to it. Empty: by straight-line distance, nothing leaves Odoo."
+msgstr "บริการคำนวณเส้นทางที่รองรับ OSRM (เซิร์ฟเวอร์ของคุณเอง หรือ https://router.project-osrm.org สำหรับทดสอบ): แผนประจำวันของพนักงานขายจะเรียงตามเวลาขับรถบนถนนจริง ตำแหน่งลูกค้าจะถูกส่งไปยังบริการนี้ เว้นว่าง: เรียงตามระยะทางเส้นตรง ไม่มีข้อมูลออกนอก Odoo"
