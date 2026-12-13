@@ -51,3 +51,66 @@ msgstr "Penjualan bulan ini"
 #, python-format
 msgid "Sales today"
 msgstr "Penjualan hari ini"
+
+#. module: mobile_sale
+#. odoo-python
+#: code:addons/mobile_sale/models/mobile_sale_customer.py:0
+msgid "Visit at the customer"
+msgstr "Kunjungan ke pelanggan"
+
+#. module: mobile_sale
+#: model:mail.activity.type,name:mobile_sale.mail_activity_type_visit
+#: model:mail.message.subtype,name:mobile_sale.mt_visit
+msgid "Customer visit"
+msgstr "Kunjungan pelanggan"
+
+#. module: mobile_sale
+#. odoo-python
+#: code:addons/mobile_sale/models/mobile_api.py:0
+msgid "Today's plan"
+msgstr "Rencana hari ini"
+
+#. module: mobile_sale
+#. odoo-python
+#: code:addons/mobile_sale/models/mobile_sale_customer.py:0
+msgid "Visit"
+msgstr "Kunjungan"
+
+#. module: mobile_sale
+#. odoo-python
+#: code:addons/mobile_sale/models/mobile_sale_customer.py:0
+msgid "An order line is not valid."
+msgstr "Ada baris pesanan yang tidak valid."
+
+#. module: mobile_sale
+#. odoo-python
+#: code:addons/mobile_sale/models/mobile_sale_customer.py:0
+msgid "A product of this order cannot be sold any more."
+msgstr "Ada produk dalam pesanan ini yang tidak dapat dijual lagi."
+
+#. module: mobile_sale
+#. odoo-python
+#: code:addons/mobile_sale/models/mobile_sale_customer.py:0
+msgid "Add at least one product."
+msgstr "Tambahkan setidaknya satu produk."
+
+#. module: mobile_sale
+#. odoo-python
+#: code:addons/mobile_sale/models/mobile_sale_customer.py:0
+msgid "Unknown catalog."
+msgstr "Katalog tidak dikenal."
+
+#. module: mobile_sale
+#: model:ir.model.fields,field_description:mobile_sale.field_res_config_settings__mobile_sale_routing_url
+msgid "Routing service for the day plan"
+msgstr "Layanan rute untuk rencana harian"
+
+#. module: mobile_sale
+#: model:ir.model.fields,help:mobile_sale.field_res_config_settings__mobile_sale_routing_url
+msgid "An OSRM-compatible routing service (your own, or https://router.project-osrm.org for a test): the day plan of salespeople is ordered by driving time on real roads. Customer locations are sent to it. Empty: by straight-line distance, nothing leaves Odoo."
+msgstr "Layanan rute yang kompatibel dengan OSRM (milik sendiri, atau https://router.project-osrm.org untuk uji coba): rencana harian tenaga penjual diurutkan menurut waktu berkendara di jalan sebenarnya. Lokasi pelanggan dikirim ke layanan ini. Kosong: menurut jarak garis lurus, tidak ada yang keluar dari Odoo."
+
+#. module: mobile_sale
+#: model_terms:ir.ui.view,arch_db:mobile_sale.res_config_settings_view_form
+msgid "Salespeople's day plan ordered by driving time on real roads, from an OSRM-compatible service (your own server, or https://router.project-osrm.org for a test). Customer locations are sent to it. Empty: by straight-line distance, nothing leaves Odoo."
+msgstr "Layanan rute yang kompatibel dengan OSRM (milik sendiri, atau https://router.project-osrm.org untuk uji coba): rencana harian tenaga penjual diurutkan menurut waktu berkendara di jalan sebenarnya. Lokasi pelanggan dikirim ke layanan ini. Kosong: menurut jarak garis lurus, tidak ada yang keluar dari Odoo."

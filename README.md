@@ -1,6 +1,6 @@
 # Mobile Sales
 
-![Odoo 20.0](https://img.shields.io/badge/Odoo-20.0-714B67) ![License LGPL-3](https://img.shields.io/badge/license-LGPL--3-blue) ![Version 20.0.1.0.0](https://img.shields.io/badge/version-20.0.1.0.0-informational)
+![Odoo 20.0](https://img.shields.io/badge/Odoo-20.0-714B67) ![License LGPL-3](https://img.shields.io/badge/license-LGPL--3-blue) ![Version 20.0.1.3.0](https://img.shields.io/badge/version-20.0.1.3.0-informational)
 
 > Quotations and their confirmation by sales managers in the MobileDoo app.
 

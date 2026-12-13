@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.mobile.sale</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="mobile_connector.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//block[@name='mobile_feature_settings']" position="inside">
+                <setting help="Salespeople's day plan ordered by driving time on real roads, from an OSRM-compatible service (your own server, or https://router.project-osrm.org for a test). Customer locations are sent to it. Empty: by straight-line distance, nothing leaves Odoo.">
+                    <field name="mobile_sale_routing_url" placeholder="https://router.example.com"/>
+                </setting>
+            </xpath>
+        </field>
+    </record>
+</odoo>

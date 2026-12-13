@@ -45,7 +45,10 @@ class MobileSaleService(models.AbstractModel):
     @api.model
     def _mobile_domain(self, scope, params):
         if scope == 'mine':
-            return [('user_id', '=', self.env.uid)]
+            # API 1.26 `stage`: quotations still to win, orders already won, or both (no stage).
+            stage = {'quotations': [('state', 'in', ['draft', 'sent'])],
+                     'orders': [('state', '=', 'sale')]}.get(params.get('stage'), [])
+            return [('user_id', '=', self.env.uid)] + stage
         if scope == 'to_approve':
             domain = [('state', 'in', OPEN_STATES)]
             if not self.env.user.has_group('sales_team.group_sale_manager'):
