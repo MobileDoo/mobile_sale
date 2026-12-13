@@ -51,3 +51,66 @@ msgstr "Ventas de este mes"
 #, python-format
 msgid "Sales today"
 msgstr "Ventas de hoy"
+
+#. module: mobile_sale
+#. odoo-python
+#: code:addons/mobile_sale/models/mobile_sale_customer.py:0
+msgid "Visit at the customer"
+msgstr "Visita al cliente"
+
+#. module: mobile_sale
+#: model:mail.activity.type,name:mobile_sale.mail_activity_type_visit
+#: model:mail.message.subtype,name:mobile_sale.mt_visit
+msgid "Customer visit"
+msgstr "Visita de cliente"
+
+#. module: mobile_sale
+#. odoo-python
+#: code:addons/mobile_sale/models/mobile_api.py:0
+msgid "Today's plan"
+msgstr "Plan de hoy"
+
+#. module: mobile_sale
+#. odoo-python
+#: code:addons/mobile_sale/models/mobile_sale_customer.py:0
+msgid "Visit"
+msgstr "Visita"
+
+#. module: mobile_sale
+#. odoo-python
+#: code:addons/mobile_sale/models/mobile_sale_customer.py:0
+msgid "An order line is not valid."
+msgstr "Una línea del pedido no es válida."
+
+#. module: mobile_sale
+#. odoo-python
+#: code:addons/mobile_sale/models/mobile_sale_customer.py:0
+msgid "A product of this order cannot be sold any more."
+msgstr "Un producto de este pedido ya no se puede vender."
+
+#. module: mobile_sale
+#. odoo-python
+#: code:addons/mobile_sale/models/mobile_sale_customer.py:0
+msgid "Add at least one product."
+msgstr "Añada al menos un producto."
+
+#. module: mobile_sale
+#. odoo-python
+#: code:addons/mobile_sale/models/mobile_sale_customer.py:0
+msgid "Unknown catalog."
+msgstr "Catálogo desconocido."
+
+#. module: mobile_sale
+#: model:ir.model.fields,field_description:mobile_sale.field_res_config_settings__mobile_sale_routing_url
+msgid "Routing service for the day plan"
+msgstr "Servicio de rutas para el plan del día"
+
+#. module: mobile_sale
+#: model:ir.model.fields,help:mobile_sale.field_res_config_settings__mobile_sale_routing_url
+msgid "An OSRM-compatible routing service (your own, or https://router.project-osrm.org for a test): the day plan of salespeople is ordered by driving time on real roads. Customer locations are sent to it. Empty: by straight-line distance, nothing leaves Odoo."
+msgstr "Un servicio de rutas compatible con OSRM (propio, o https://router.project-osrm.org para probar): el plan del día de los vendedores se ordena por tiempo de conducción en carreteras reales. Se le envían las ubicaciones de los clientes. Vacío: por distancia en línea recta, nada sale de Odoo."
+
+#. module: mobile_sale
+#: model_terms:ir.ui.view,arch_db:mobile_sale.res_config_settings_view_form
+msgid "Salespeople's day plan ordered by driving time on real roads, from an OSRM-compatible service (your own server, or https://router.project-osrm.org for a test). Customer locations are sent to it. Empty: by straight-line distance, nothing leaves Odoo."
+msgstr "Un servicio de rutas compatible con OSRM (propio, o https://router.project-osrm.org para probar): el plan del día de los vendedores se ordena por tiempo de conducción en carreteras reales. Se le envían las ubicaciones de los clientes. Vacío: por distancia en línea recta, nada sale de Odoo."

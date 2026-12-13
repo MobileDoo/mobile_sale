@@ -51,3 +51,66 @@ msgstr "今月の売上"
 #, python-format
 msgid "Sales today"
 msgstr "本日の売上"
+
+#. module: mobile_sale
+#. odoo-python
+#: code:addons/mobile_sale/models/mobile_sale_customer.py:0
+msgid "Visit at the customer"
+msgstr "顧客訪問"
+
+#. module: mobile_sale
+#: model:mail.activity.type,name:mobile_sale.mail_activity_type_visit
+#: model:mail.message.subtype,name:mobile_sale.mt_visit
+msgid "Customer visit"
+msgstr "顧客訪問"
+
+#. module: mobile_sale
+#. odoo-python
+#: code:addons/mobile_sale/models/mobile_api.py:0
+msgid "Today's plan"
+msgstr "今日の予定"
+
+#. module: mobile_sale
+#. odoo-python
+#: code:addons/mobile_sale/models/mobile_sale_customer.py:0
+msgid "Visit"
+msgstr "訪問"
+
+#. module: mobile_sale
+#. odoo-python
+#: code:addons/mobile_sale/models/mobile_sale_customer.py:0
+msgid "An order line is not valid."
+msgstr "無効な注文明細があります。"
+
+#. module: mobile_sale
+#. odoo-python
+#: code:addons/mobile_sale/models/mobile_sale_customer.py:0
+msgid "A product of this order cannot be sold any more."
+msgstr "この注文の商品の一つは販売できなくなりました。"
+
+#. module: mobile_sale
+#. odoo-python
+#: code:addons/mobile_sale/models/mobile_sale_customer.py:0
+msgid "Add at least one product."
+msgstr "商品を1つ以上追加してください。"
+
+#. module: mobile_sale
+#. odoo-python
+#: code:addons/mobile_sale/models/mobile_sale_customer.py:0
+msgid "Unknown catalog."
+msgstr "不明なカタログです。"
+
+#. module: mobile_sale
+#: model:ir.model.fields,field_description:mobile_sale.field_res_config_settings__mobile_sale_routing_url
+msgid "Routing service for the day plan"
+msgstr "1日の予定のルート検索サービス"
+
+#. module: mobile_sale
+#: model:ir.model.fields,help:mobile_sale.field_res_config_settings__mobile_sale_routing_url
+msgid "An OSRM-compatible routing service (your own, or https://router.project-osrm.org for a test): the day plan of salespeople is ordered by driving time on real roads. Customer locations are sent to it. Empty: by straight-line distance, nothing leaves Odoo."
+msgstr "OSRM 互換のルート検索サービス（自社サーバー、またはテスト用の https://router.project-osrm.org）：営業担当の1日の予定を実際の道路の運転時間で並べます。顧客の位置情報が送信されます。空欄：直線距離で並べ、Odoo の外には何も送信しません。"
+
+#. module: mobile_sale
+#: model_terms:ir.ui.view,arch_db:mobile_sale.res_config_settings_view_form
+msgid "Salespeople's day plan ordered by driving time on real roads, from an OSRM-compatible service (your own server, or https://router.project-osrm.org for a test). Customer locations are sent to it. Empty: by straight-line distance, nothing leaves Odoo."
+msgstr "OSRM 互換のルート検索サービス（自社サーバー、またはテスト用の https://router.project-osrm.org）：営業担当の1日の予定を実際の道路の運転時間で並べます。顧客の位置情報が送信されます。空欄：直線距離で並べ、Odoo の外には何も送信しません。"
